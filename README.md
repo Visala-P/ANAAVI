@@ -2,6 +2,34 @@
 
 A production-ready marketing website for **ANAAVI**, an AI software company. Built with React 19, TypeScript, Vite, Tailwind CSS, and Framer Motion.
 
+## Deploying
+
+### GitHub
+
+The repository already points at `origin`. If you want GitHub Pages hosting, the repo now includes a Pages workflow that builds with the correct base path for `ANNAVI`:
+
+- Push to `main`
+- Enable GitHub Pages in the repository settings if prompted
+- The workflow will publish the built `dist` folder
+
+If you just want to push source control changes to GitHub, commit and push to `main`:
+
+```bash
+git add .
+git commit -m "Prepare deployment"
+git push origin main
+```
+
+### Vercel
+
+Import the GitHub repository into Vercel with these settings:
+
+- Framework preset: `Vite`
+- Build command: `npm run build`
+- Output directory: `dist`
+
+The included `vercel.json` keeps React Router routes such as `/about` and `/connect` working on refresh.
+
 ## Tech stack
 
 - **React 19** + **TypeScript**

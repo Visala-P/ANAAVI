@@ -5,6 +5,7 @@ import path from "node:path";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  base: process.env.GITHUB_PAGES === "true" ? "/ANNAVI/" : "/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
