@@ -1,4 +1,3 @@
-import type { Color } from "framer-motion";
 import {
   Brain,
   Zap,
@@ -15,7 +14,7 @@ export interface PipelineStep {
 }
 
 export interface Principle {
-  accent: Color | undefined;
+  accent: string | undefined;
   icon: LucideIcon;
   title: string;
   description: string;
