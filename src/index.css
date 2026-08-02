@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-body: "Inter", "Plus Jakarta Sans", sans-serif;
+
+  /* Light theme */
+  --background: 210 25% 98%;
+  --foreground: 224 42% 10%;
+  --surface: 0 0% 100%;
+  --surface-2: 220 30% 95%;
+  --border: 220 20% 88%;
+  --muted-foreground: 220 12% 42%;
+
+  --primary: 234 84% 61%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 224 45% 34%;
+  --accent-foreground: 0 0% 100%;
+  --ring: 234 84% 61%;
+  --hero-primary: 261 46% 26%;
+  --hero-secondary: 42 62% 48%;
+  --hero-particle: 261 38% 22%;
+  --hero-glow: 261 48% 18%;
+}
+
+.dark {
+  --background: 226 44% 6%;
+  --foreground: 220 30% 94%;
+  --surface: 226 34% 9%;
+  --surface-2: 226 28% 13%;
+  --border: 224 22% 19%;
+  --muted-foreground: 220 12% 65%;
+
+  --primary: 234 90% 70%;
+  --primary-foreground: 226 44% 8%;
+  --accent: 38 90% 65%;
+  --accent-foreground: 26 40% 12%;
+  --ring: 234 90% 70%;
+  --hero-primary: 234 90% 70%;
+  --hero-secondary: 38 90% 65%;
+  --hero-particle: 234 90% 70%;
+  --hero-glow: 234 90% 70%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-background text-foreground;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: hsl(var(--primary) / 0.25);
+  color: hsl(var(--foreground));
+}
+
+:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(
+      120deg,
+      hsl(var(--foreground)) 0%,
+      hsl(var(--foreground)) 40%,
+      hsl(var(--primary)) 75%,
+      hsl(var(--accent)) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glass {
+    background: hsl(var(--surface) / 0.6);
+    backdrop-filter: blur(16px) saturate(160%);
+    -webkit-backdrop-filter: blur(16px) saturate(160%);
+  }
+
+  .bg-dot-grid {
+    background-image: radial-gradient(hsl(var(--border)) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
