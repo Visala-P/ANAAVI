@@ -30,11 +30,11 @@ export function SectionHeading({
       )}
     >
       {eyebrow ? <Badge>{eyebrow}</Badge> : null}
-      <h2 className="max-w-2xl font-display text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl">
+      <h2 className="w-full max-w-[40rem] font-display text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl">
         {title}
       </h2>
       {description ? (
-        <p className="max-w-2xl text-balance text-base text-muted sm:text-lg">
+        <p className="w-full max-w-[44rem] text-balance text-base text-muted sm:text-lg">
           {description}
         </p>
       ) : null}

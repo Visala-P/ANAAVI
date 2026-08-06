@@ -7,7 +7,7 @@ export function WhatAnaaviIs() {
     <section className="relative bg-background py-24 lg:py-[120px] dark:bg-[#010312]">
       <div className="mx-auto w-full max-w-[1180px] px-8">
         <RefSectionHead
-          eyebrow="What Anaavi Is"
+          eyebrow="THE MISSION"
           title="Three requirements shaped every technical decision."
           description="Anaavi is not a general-purpose conversational AI adapted for children. It is built from the ground up around the specific needs of neurodiverse interaction."
         />

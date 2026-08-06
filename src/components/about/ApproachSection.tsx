@@ -6,20 +6,16 @@ import { APPROACH_PHASES } from "@/lib/data/system";
 export function ApproachSection() {
   return (
     <section className="relative bg-background py-24 lg:py-[120px] dark:bg-[#010312]">
-      <Container className="flex flex-col gap-14">
+      <Container className="mx-auto w-full max-w-[1180px] px-8">
         <div className="max-w-3xl">
           <Badge className="mb-8 border-border bg-surface-2 px-4 py-2 font-mono text-[12.5px] tracking-[0.18em] text-primary dark:border-[#232B4A] dark:bg-[rgba(47,191,160,0.06)] dark:text-[#2FBFA0]">
             <span className="h-1.5 w-1.5 rounded-full bg-[#2FBFA0]" />
-            THE APPROACH
+            METHODOLOGY
           </Badge>
-          <h2 className="max-w-[12ch] font-display text-[24px] font-semibold leading-[1.15] tracking-tight text-foreground dark:text-[#F3F5FB] sm:text-[28px] lg:text-[34px]">
+          <h2 className="max-w-none font-display text-[24px] font-semibold leading-[1.15] tracking-tight text-foreground dark:text-[#F3F5FB] sm:text-[28px] lg:text-[34px]">
             Six phases, shaped with clinical guidance.
           </h2>
-          <p className="mt-5 max-w-[46rem] text-[16.5px] leading-[1.6] text-muted dark:text-[#97A1B8]">
-            Every activity follows the same cycle: model the behaviour, prompt
-            gently, wait, reinforce, and gradually step back as independence
-            grows.
-          </p>
+          <p className="my-5 max-w-[46rem] text-[16.5px] leading-[1.6] text-muted dark:text-[#97A1B8]"> Every activity follows the same cycle: model the behaviour, prompt gently, wait, reinforce, and gradually step back as independence grows. </p>
         </div>
 
         <motion.div
@@ -27,7 +23,7 @@ export function ApproachSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="grid grid-cols-1 gap-5 lg:grid-cols-6"
+          className="mt-10 grid grid-cols-1 gap-5 lg:grid-cols-6"
         >
           {APPROACH_PHASES.map((phase, index) => (
             <motion.article
@@ -44,7 +40,7 @@ export function ApproachSection() {
               <h3 className="mb-4 font-display text-[18px] font-semibold leading-[1.15] text-foreground dark:text-[#F3F5FB]">
                 {phase.title}
               </h3>
-              <p className="text-[14px] leading-[1.6] text-muted dark:text-[#97A1B8]">
+              <p className="text-[14.5px] leading-[1.6] text-muted dark:text-[#97A1B8]">
                 {phase.description}
               </p>
             </motion.article>

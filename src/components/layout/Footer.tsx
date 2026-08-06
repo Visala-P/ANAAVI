@@ -69,12 +69,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-4 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs text-muted">
-            © {year} ANAAVI. All rights reserved.
-          </p>
-          <p className="text-xs text-muted">
-            Designed &amp; Developed for ANAAVI
+        <div className="flex flex-col gap-4 pt-8 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-center text-xs text-muted">
+            © {year} ANAAVI
           </p>
         </div>
       </Container>

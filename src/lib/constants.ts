@@ -1,16 +1,14 @@
-import type { NavItem, SocialLink } from "@/types";
-import { AtSign, Code2, Briefcase, PlayCircle } from "lucide-react";
-
+import type { NavItem} from "@/types";
+import { FaLinkedin, FaInstagram } from "react-icons/fa";
 export const SITE_NAME = "ANAAVI";
 
-export const SITE_TAGLINE = "Intelligence, engineered for everyone.";
+export const SITE_TAGLINE = "Intelligence, that cares.";
 
 export const NAV_ITEMS: NavItem[] = [
   { label: "Home", path: "/" },
   { label: "About", path: "/about" },
-  { label: "Features", path: "/features" },
   { label: "Download", path: "/download" },
-  { label: "Benchmarks", path: "/benchmarks" },
+  { label: "Research", path: "/research" },
 ];
 
 export const FOOTER_LINKS: NavItem[] = [
@@ -18,11 +16,17 @@ export const FOOTER_LINKS: NavItem[] = [
   { label: "Terms", path: "/terms" },
 ];
 
-export const SOCIAL_LINKS: SocialLink[] = [
-  { label: "X (Twitter)", href: "https://twitter.com", icon: AtSign },
-  { label: "GitHub", href: "https://github.com", icon: Code2 },
-  { label: "LinkedIn", href: "https://linkedin.com", icon: Briefcase },
-  { label: "YouTube", href: "https://youtube.com", icon: PlayCircle },
+export const SOCIAL_LINKS = [
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/company/anaavi/",
+    icon: FaLinkedin,
+  },
+  {
+    label: "Instagram",
+    href: "https://www.instagram.com/anaavi.ai",
+    icon: FaInstagram,
+  },
 ];
 
 export const THEME_STORAGE_KEY = "anaavi-theme";

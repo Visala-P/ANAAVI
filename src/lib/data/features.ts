@@ -4,8 +4,6 @@ import {
   Zap,
   CloudCog,
   Lock,
-  Plug,
-  Workflow,
   Laptop,
 } from "lucide-react";
 import type { FeatureItem } from "@/types";
@@ -42,21 +40,10 @@ export const FEATURES: FeatureItem[] = [
       "No ad targeting, no data resale. You decide what's remembered, and you can erase it anytime.",
   },
   {
-    icon: Plug,
-    title: "API Ready",
-    description:
-      "A clean, documented API and SDKs so you can bring ANAAVI into your own products in an afternoon.",
-  },
-  {
-    icon: Workflow,
-    title: "Custom Workflows",
-    description:
-      "Chain actions into repeatable workflows — from a single prompt to a full automation pipeline.",
-  },
-  {
     icon: Laptop,
     title: "Cross Platform",
     description:
       "One consistent experience on Windows, macOS, Linux, Android, and iOS — no feature left behind.",
   },
+  
 ];

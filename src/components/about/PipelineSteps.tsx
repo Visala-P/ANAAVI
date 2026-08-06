@@ -7,7 +7,7 @@ export function PipelineSteps() {
     <section className="relative bg-background py-24 lg:py-[120px] dark:bg-[#010312]">
       <div className="mx-auto w-full max-w-[1180px] px-8">
         <RefSectionHead
-          eyebrow="How It Works"
+          eyebrow="INFRASTRUCTURE"
           title="A five-layer pipeline, in the order signal actually flows."
           description="Each layer has one responsibility and hands off to the next — perception never touches memory directly, and reasoning never touches language generation directly."
         />
@@ -32,7 +32,7 @@ export function PipelineSteps() {
               <h3 className="mb-2.5 font-display text-[18px] font-semibold text-foreground dark:text-[#F3F5FB]">
                 {item.title}
               </h3>
-              <p className="max-w-[600px] text-[15.5px] text-muted dark:text-[#97A1B8]">
+              <p className="max-w-[800px] text-[15.5px] text-muted dark:text-[#97A1B8]">
                 {item.description}
               </p>
             </motion.div>

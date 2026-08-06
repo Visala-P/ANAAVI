@@ -1,8 +1,6 @@
 import { motion, type Variants } from "framer-motion";
-import { ArrowRight, BarChart3 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Container } from "@/components/ui/Container";
-import { buttonVariants } from "@/components/ui/Button";
 import { ParticlesBackground } from "@/components/home/ParticlesBackground";
 import { NeuralConstellation } from "@/components/home/NeuralConstellation";
 
@@ -36,16 +34,19 @@ export function Hero() {
           <div className="flex flex-col items-start gap-6">
 
             <motion.h1 
-  variants={fadeUp} 
-  initial="hidden" 
-  animate="show" 
-  custom={0.1} 
-  className="max-w-xl text-balance font-display text-3xl font-bold leading-[1.08] tracking-tight text-foreground sm:text-4xl lg:text-5xl dark:text-white"
-> 
-  Every mind learns differently, <span className="bg-gradient-to-r from-[#5e5ad4] via-[#726eeb] to-[#7394ee] bg-clip-text text-transparent">Anaavi learns that too.</span>
-</motion.h1>
-
-
+              variants={fadeUp} 
+              initial="hidden" 
+              animate="show" 
+              custom={0.1} 
+              /* Added text-black dark:text-white to handle base heading toggle colors */
+              className="max-w-xl text-balance font-display text-3xl font-bold leading-[1.08] tracking-tight text-black sm:text-4xl lg:text-5xl dark:text-white"
+            > 
+              Every mind learns differently,{" "}
+              {/* Updated span classes to clean text-black dark:text-white variants natively */}
+              <span className="text-black dark:text-white">
+                Anaavi learns that too.
+              </span>
+            </motion.h1>
 
             <motion.p
               variants={fadeUp}
@@ -54,34 +55,10 @@ export function Hero() {
               custom={0.2}
               className="max-w-lg text-pretty text-base text-muted sm:text-lg"
             >
-              Anaavi is an adaptive, completely private, local AI companion that meets neurodiverse children exactly where they are through comforting, emotion-aware interactions, providing steady, reliable guidance without relying on cloud servers or requiring a clinician in the room.
+              Anaavi is a private, local AI companion that supports neurodiverse children through comforting, emotion-aware interactions—delivering reliable guidance without cloud dependencies or on-site clinicians.
             </motion.p>
 
-            <motion.div
-              variants={fadeUp}
-              initial="hidden"
-              animate="show"
-              custom={0.3}
-              className="flex flex-col gap-3 sm:flex-row"
-            >
-              <Link
-                to="/about"
-                className={buttonVariants({ size: "lg", className: "group" })}
-              >
-                Learn more
-                <ArrowRight
-                  className="h-4 w-4 transition-transform group-hover:translate-x-1"
-                  aria-hidden="true"
-                />
-              </Link>
-              <Link
-                to="/benchmarks"
-                className={buttonVariants({ variant: "secondary", size: "lg", className: "group" })}
-              >
-                <BarChart3 className="h-4 w-4" aria-hidden="true" />
-                Benchmarks
-              </Link>
-            </motion.div>
+            
           </div>
 
           <motion.div

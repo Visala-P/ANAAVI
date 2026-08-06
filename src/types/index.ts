@@ -5,6 +5,7 @@ export type Theme = "light" | "dark";
 export interface NavItem {
   label: string;
   path: string;
+  children?: NavItem[];
 }
 
 export interface FeatureItem {
@@ -19,11 +20,6 @@ export interface ValueCardItem {
   description: string;
 }
 
-export interface TimelineItem {
-  year: string;
-  title: string;
-  description: string;
-}
 
 export interface StatItem {
   value: string;
@@ -42,15 +38,6 @@ export interface DownloadPlatform {
   size: string;
 }
 
-export interface PricingPlan {
-  name: string;
-  price: string;
-  cadence: string;
-  description: string;
-  features: string[];
-  highlighted?: boolean;
-  cta: string;
-}
 
 export interface SocialLink {
   label: string;

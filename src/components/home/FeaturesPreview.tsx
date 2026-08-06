@@ -1,6 +1,4 @@
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
-import { ArrowUpRight } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { FEATURES } from "@/lib/data/features";
@@ -13,8 +11,8 @@ export function FeaturesPreview() {
       <Container className="flex flex-col gap-14">
         <SectionHeading
           eyebrow="Why ANAAVI"
-          title="Every detail, tuned for daily use"
-          description="ANAAVI is built to disappear into your workflow — quick when you need speed, careful when you need accuracy."
+          title="Everything ANAAVI brings to the table"
+          description="Each feature is designed to work quietly in the background, so the only thing you notice is how much faster you move."
         />
 
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -40,13 +38,6 @@ export function FeaturesPreview() {
           ))}
         </div>
 
-        <Link
-          to="/features"
-          className="mx-auto flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
-        >
-          See all features
-          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-        </Link>
       </Container>
     </section>
   );
