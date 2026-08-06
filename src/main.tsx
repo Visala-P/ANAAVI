@@ -1,7 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { BrowserRouter } from "react-router-dom";
-import { HelmetProvider } from "react-helmet-async";
+import { HashRouter } from "react-router-dom";import { HelmetProvider } from "react-helmet-async";
 import App from "@/App";
 import { ThemeProvider } from "@/context/ThemeContext";
 import "@/index.css";
@@ -15,11 +14,11 @@ if (!rootElement) {
 createRoot(rootElement).render(
   <StrictMode>
     <HelmetProvider>
-      <BrowserRouter>
+      <HashRouter>
         <ThemeProvider>
           <App />
         </ThemeProvider>
-      </BrowserRouter>
+      </HashRouter>
     </HelmetProvider>
   </StrictMode>
 );
