@@ -2,55 +2,76 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <!-- Changed type to image/png and href to /image.png -->
-    <link rel="icon" type="./image/png" href="/image.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" href="./image.png" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
 
     <title>ANAAVI — Intelligence, That Cares</title>
+
     <meta
       name="description"
       content="ANAAVI builds fast, secure, and privacy-first AI software that works the way you do — across Windows, macOS, Linux, Android, and iOS."
     />
+
     <meta name="theme-color" content="#0b0d14" />
     <meta name="color-scheme" content="light dark" />
 
-   
     <meta property="og:site_name" content="ANAAVI" />
-    <!-- Added LinkedIn Profile Link Reference for modern social scrapers -->
-    <meta property="og:see_also" content="https://www.linkedin.com/company/anaavi/" />
-    <meta property="og:see_also" content="https://www.instagram.com/anaavi.ai/" />
-
-    <!-- Instagram / Twitter Card Meta -->
-    <meta name="instagram:card" content="summary_large_image" />
-    <meta name="instagram:title" content="ANAAVI — Intelligence, That Cares" />
+    <meta property="og:title" content="ANAAVI — Intelligence, That Cares" />
     <meta
-      name="instagram:description"
-      content="ANAAVI builds fast, secure, and privacy-first AI software that works the way you do."
+      property="og:description"
+      content="ANAAVI builds fast, secure, and privacy-first AI software."
+    />
+    <meta property="og:type" content="website" />
+
+    <meta
+      property="og:image"
+      content="https://visala-p.github.io/ANAAVI/image.png"
     />
 
-    <!-- Structured Organization Schema (Tells Google Search about your official social handles) -->
+    <meta
+      property="og:url"
+      content="https://visala-p.github.io/ANAAVI/"
+    />
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "ANAAVI",
-        "url": "https://anaavi.com",
+        "url": "https://visala-p.github.io/ANAAVI/",
+        "logo": "https://visala-p.github.io/ANAAVI/image.png",
         "sameAs": [
-          "https://linkedin.com",
-          "https://instagram.com"
+          "https://www.linkedin.com/company/anaavi/",
+          "https://www.instagram.com/anaavi.ai/"
         ]
       }
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
   </head>
+
   <body>
     <div id="root"></div>
+
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
