@@ -5,14 +5,10 @@ import path from "node:path";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: process.env.GITHUB_PAGES === "true" ? "/ANAAVI/" : "/",
+  base: "/ANAAVI/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
-  },
-  build: {
-    target: "es2022",
-    sourcemap: false,
   },
 });
