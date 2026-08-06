@@ -1,5 +1,4 @@
 import { motion, type Variants } from "framer-motion";
-import { Link } from "react-router-dom";
 import { Container } from "@/components/ui/Container";
 import { ParticlesBackground } from "@/components/home/ParticlesBackground";
 import { NeuralConstellation } from "@/components/home/NeuralConstellation";
